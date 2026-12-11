@@ -3,7 +3,7 @@
   <img src="cabecera.webp" width="100%" alt="Lio: pegatinas de cromo, vinilo y papel sobre fondo negro">
 </picture>
 
-**Desarrollador full stack.** Monto equipos de agentes de IA que trabajan de noche, y los frenos para que no la líen. También hago webs, apps de Android y programas de Windows.
+Hago webs, apps de Android y programas de Windows. Si algo se repite, lo automatizo; si puede romperse, le pongo un freno.
 
 ### Para probar
 
