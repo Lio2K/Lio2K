@@ -21,6 +21,12 @@ Hago webs, apps de Android y programas de Windows. Si algo se repite, lo automat
 
 ### En el taller
 
+<a href="https://ovgod.app"><img src="ovgod.webp" width="165" align="left" alt="Logo de OVGOD"></a>
+
+**[OVGOD](https://ovgod.app)**<br>Algo para quien hace directos de Dead by Daylight. Muy pronto.
+
+<br clear="left">
+
 <img src="kingdom.webp" width="165" align="left" alt="Sello negro de Loi's Kingdom">
 
 **Loi's Kingdom**<br>Mis agentes trabajan de noche en varios proyectos a la vez, se revisan entre ellos y tienen límite de gasto. Todavía no es público.
