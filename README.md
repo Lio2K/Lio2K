@@ -1,40 +1,51 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="cabecera-movil-quieta.webp">
+  <source media="(max-width: 600px)" srcset="cabecera-movil.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="cabecera-quieta.webp">
-  <img src="cabecera.webp" width="100%" alt="Lio: pegatinas de cromo, vinilo y papel sobre fondo negro">
+  <img src="cabecera.webp" width="100%" alt="Lio2K. Etiquetas de hardware sobre negro: Lio2K en matriz de puntos con un LED rojo, DROP 001 en dígitos LED, inventario SN 0001 y un sello holográfico. Contadores LED: 1 proyecto público y 3 en el taller.">
 </picture>
 
 Hago webs, apps de Android y programas de Windows. Si algo se repite, lo automatizo; si puede romperse, le pongo un freno.
 
-### Para probar
+### Público
 
-<a href="https://github.com/Lio2K/kingdom-guard"><img src="kingdom-guard.webp" width="165" align="left" alt="Pegatina roja: git add . tachado"></a>
+<a href="https://github.com/Lio2K/kingdom-guard"><picture>
+  <source media="(max-width: 600px)" srcset="etiqueta-kingdom-guard-movil.webp">
+  <img src="etiqueta-kingdom-guard.webp" width="100%" alt="kingdom-guard: etiqueta de inventario con la versión 0.1.3, sello QC PASSED con 32 de 32 pruebas y licencia MIT">
+</picture></a>
 
-**[kingdom-guard](https://github.com/Lio2K/kingdom-guard)**<br>Frena los errores de los agentes de IA antes de que lleguen al repositorio. Gratis, en Python y sin dependencias.
+**[kingdom-guard](https://github.com/Lio2K/kingdom-guard)** · v0.1.3 · 32/32 pruebas · MIT<br>
+Frena los errores de los agentes de IA antes de que lleguen al repositorio. En Python y sin dependencias.
 
-<br clear="left">
+### Muy pronto
 
-<a href="https://github.com/Lio2K/godot-settings-kit-free"><img src="settings-kit.webp" width="165" align="left" alt="Pegatina morada con las teclas W, A, S y D"></a>
+<picture>
+  <source media="(max-width: 600px)" srcset="etiqueta-pronto-movil.webp">
+  <img src="etiqueta-pronto.webp" width="100%" alt="Dos cintas Dymo, Settings Kit y OVGOD, junto a PRONTO en matriz de puntos">
+</picture>
 
-**[Settings Kit](https://github.com/Lio2K/godot-settings-kit-free)**<br>Menú de ajustes, teclas e idiomas para juegos hechos con Godot 4. Gratis, en versión preliminar.
-
-<br clear="left">
+**Settings Kit** para Godot y **OVGOD**.
 
 ### En el taller
 
-<a href="https://ovgod.app"><img src="ovgod.webp" width="165" align="left" alt="Logo de OVGOD"></a>
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="etiqueta-kingdom-movil-quieta.webp">
+  <source media="(max-width: 600px)" srcset="etiqueta-kingdom-movil.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="etiqueta-kingdom-quieta.webp">
+  <img src="etiqueta-kingdom.webp" width="100%" alt="Loi en puntos LED, que se enciende fila a fila con su piloto rojo, y una cinta Dymo con Loi's Kingdom">
+</picture>
 
-**[OVGOD](https://ovgod.app)**<br>Algo para quien hace directos de Dead by Daylight. Muy pronto.
-
-<br clear="left">
-
-<img src="kingdom.webp" width="165" align="left" alt="Sello negro de Loi's Kingdom">
-
-**Loi's Kingdom**<br>Mis agentes trabajan de noche en varios proyectos a la vez, se revisan entre ellos y tienen límite de gasto. Todavía no es público.
-
-<br clear="left">
+**Loi's Kingdom**<br>
+Un equipo de agentes de IA que trabaja de noche en mis proyectos. Se revisan entre ellos y tienen límite de gasto. Todavía no es público.
 
 ### Con qué
 
-`JavaScript` `TypeScript` `React` `Three.js` `Python` `C#` `.NET` `PHP` `Java` `MySQL` `SQLite` `Supabase`
+<picture>
+  <source media="(max-width: 600px)" srcset="badges/tecnologias-movil.svg">
+  <img src="badges/tecnologias.svg" width="100%" alt="JavaScript, TypeScript, Python, C#, PHP, Java, React, Three.js, .NET, MySQL, SQLite y Supabase">
+</picture>
 
-<sub>Las pegatinas están dibujadas con código.</sub>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="firma-clara.svg">
+  <img src="firma.svg" width="520" alt="Firma de Lio. Hecho por Lio, github.com/Lio2K">
+</picture>
