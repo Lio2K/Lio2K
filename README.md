@@ -17,15 +17,6 @@ Hago webs, apps de Android y programas de Windows. Si algo se repite, lo automat
 **[kingdom-guard](https://github.com/Lio2K/kingdom-guard)** · v0.1.3 · 32/32 pruebas · MIT<br>
 Frena los errores de los agentes de IA antes de que lleguen al repositorio. En Python y sin dependencias.
 
-### Muy pronto
-
-<picture>
-  <source media="(max-width: 600px)" srcset="etiqueta-pronto-movil.webp">
-  <img src="etiqueta-pronto.webp" width="100%" alt="Dos cintas Dymo, Settings Kit y OVGOD, junto a PRONTO en matriz de puntos">
-</picture>
-
-**Settings Kit** para Godot y **OVGOD**.
-
 ### En el taller
 
 <picture>
