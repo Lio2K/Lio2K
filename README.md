@@ -1,42 +1,39 @@
+<p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="cabecera-movil-quieta.webp">
-  <source media="(max-width: 600px)" srcset="cabecera-movil.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="cabecera-quieta.webp">
-  <img src="cabecera.webp" width="100%" alt="Lio2K. Etiquetas de hardware sobre negro: Lio2K en matriz de puntos con un LED rojo, DROP 001 en dígitos LED, inventario SN 0001 y un sello holográfico. Contadores LED: 1 proyecto público y 3 en el taller.">
+  <source media="(max-width: 600px)" srcset="img/cabecera-movil-quieta.webp">
+  <img src="img/cabecera-quieta.webp" width="100%" alt="Lio2K™. Hago webs, apps y programas. Software y ciberseguridad. Al lado, las aletas de un disipador de metal con una luz roja encendida detrás.">
 </picture>
+</p>
 
-Hago webs, apps de Android y programas de Windows. Si algo se repite, lo automatizo; si puede romperse, le pongo un freno.
+Soy Lio. Hago webs, apps de Android y programas de Windows, casi siempre con agentes de IA de por medio. Me dedico también a la ciberseguridad y estoy empezando con la robótica.
 
-### Público
-
+<p>
 <a href="https://github.com/Lio2K/kingdom-guard"><picture>
-  <source media="(max-width: 600px)" srcset="etiqueta-kingdom-guard-movil.webp">
-  <img src="etiqueta-kingdom-guard.webp" width="100%" alt="kingdom-guard: etiqueta de inventario con la versión 0.1.3, sello QC PASSED con 32 de 32 pruebas y licencia MIT">
+  <source media="(max-width: 600px)" srcset="img/kingdom-guard-movil.webp">
+  <img src="img/kingdom-guard.webp" width="100%" alt="kingdom-guard. Dos órdenes, git add . y cat .env, chocan contra una ranura roja en una placa de metal y se paran ahí. La tercera, git commit -- src/app.py, pasa por el hueco y llega al repo.">
 </picture></a>
+</p>
 
-**[kingdom-guard](https://github.com/Lio2K/kingdom-guard)** · v0.1.3 · 32/32 pruebas · MIT<br>
-Frena los errores de los agentes de IA antes de que lleguen al repositorio. En Python y sin dependencias.
+**[kingdom-guard](https://github.com/Lio2K/kingdom-guard)** frena los errores de los agentes de IA antes de que lleguen al repositorio. En Python y sin dependencias.<br><sub>v0.1.3 · 32 de 32 pruebas · MIT</sub>
 
-### En el taller
+<p>
+<a href="https://github.com/Lio2K/kingdom-starter"><picture>
+  <source media="(max-width: 600px)" srcset="img/kingdom-starter-movil.webp">
+  <img src="img/kingdom-starter.webp" width="100%" alt="kingdom-starter, escrito en puntos de luz. Debajo, sus cuatro pasos: cola, la siguiente tarea; agente, la hace; revisor, otro modelo la mira; lección, si algo falla. Un LED rojo marca al revisor.">
+</picture></a>
+</p>
 
+**[kingdom-starter](https://github.com/Lio2K/kingdom-starter)** es una plantilla para montar tu propio equipo de agentes de Claude Code, con cola de tareas, revisión y tope de gasto. En Python y sin dependencias.<br><sub>119 de 119 pruebas · MIT</sub>
+
+**En el taller:** Loi's Kingdom, el equipo de agentes que trabaja de noche en mis proyectos. Es privado; kingdom-starter es su versión abierta.
+
+**Con qué:** Python, TypeScript, C#, PHP, Java, Supabase y MySQL.
+
+<p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="etiqueta-kingdom-movil-quieta.webp">
-  <source media="(max-width: 600px)" srcset="etiqueta-kingdom-movil.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="etiqueta-kingdom-quieta.webp">
-  <img src="etiqueta-kingdom.webp" width="100%" alt="Loi en puntos LED, que se enciende fila a fila con su piloto rojo, y una cinta Dymo con Loi's Kingdom">
+  <source media="(prefers-color-scheme: light)" srcset="img/firma-negra.webp">
+  <img src="img/firma-blanca.webp" width="180" alt="Lio, firmado a mano">
 </picture>
+</p>
 
-**Loi's Kingdom**<br>
-Un equipo de agentes de IA que trabaja de noche en mis proyectos. Se revisan entre ellos y tienen límite de gasto. Todavía no es público.
-
-### Con qué
-
-<picture>
-  <source media="(max-width: 600px)" srcset="badges/tecnologias-movil.svg">
-  <img src="badges/tecnologias.svg" width="100%" alt="JavaScript, TypeScript, Python, C#, PHP, Java, React, Three.js, .NET, MySQL, SQLite y Supabase">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="firma-clara.svg">
-  <img src="firma.svg" width="520" alt="Firma de Lio. Hecho por Lio, github.com/Lio2K">
-</picture>
+<sub>Fotos: Charlie Belvin Designs y One Idea LLC, CC0. La luz roja está añadida.</sub>
