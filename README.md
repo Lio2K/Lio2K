@@ -1,7 +1,9 @@
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="img/cabecera-movil-quieta.webp">
-  <img src="img/cabecera-quieta.webp" width="100%" alt="Lio2K™. Hago webs, apps y programas. Software y ciberseguridad. Al lado, las aletas de un disipador de metal con una luz roja encendida detrás.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="img/cabecera-movil-quieta.webp">
+  <source media="(max-width: 600px)" srcset="img/cabecera-movil.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="img/cabecera-quieta.webp">
+  <img src="img/cabecera.webp" width="100%" alt="Lio2K™. Hago webs, apps y programas. Software y ciberseguridad. Al lado, las aletas de un disipador de metal con una luz roja encendida detrás.">
 </picture>
 </p>
 
