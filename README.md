@@ -21,7 +21,7 @@ Soy Lio. Apps de Android y programas de Windows, casi siempre con agentes de IA 
 <p>
 <a href="https://github.com/Lio2K/kingdom-starter"><picture>
   <source media="(max-width: 600px)" srcset="img/kingdom-starter-movil.webp">
-  <img src="img/kingdom-starter.webp" width="100%" alt="kingdom-starter. Debajo, sus cuatro pasos: cola, la siguiente tarea; agente, la hace; revisor, otro modelo la mira; lección, si algo falla. Un LED rojo marca al revisor.">
+  <img src="img/kingdom-starter.webp" width="100%" alt="kingdom-starter. Sus cuatro pasos: cola, la siguiente tarea; agente, la hace; revisor, otro modelo la mira; lección, si algo falla. Un LED rojo marca al revisor.">
 </picture></a>
 </p>
 
