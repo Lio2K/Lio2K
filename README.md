@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-Soy Lio. Hago webs, apps de Android y programas de Windows, casi siempre con agentes de IA de por medio. Me dedico también a la ciberseguridad y estoy empezando con la robótica.
+Soy Lio. Apps de Android y programas de Windows, casi siempre con agentes de IA de por medio. Vengo de la ciberseguridad y estoy empezando con la robótica.
 
 <p>
 <a href="https://github.com/Lio2K/kingdom-guard"><picture>
@@ -16,16 +16,16 @@ Soy Lio. Hago webs, apps de Android y programas de Windows, casi siempre con age
 </picture></a>
 </p>
 
-**[kingdom-guard](https://github.com/Lio2K/kingdom-guard)** frena los errores de los agentes de IA antes de que lleguen al repositorio. En Python y sin dependencias.<br><sub>v0.1.3 · 32 de 32 pruebas · MIT</sub>
+**[kingdom-guard](https://github.com/Lio2K/kingdom-guard)** frena los errores de los agentes de IA antes de que lleguen al repositorio.<br><sub>v0.1.3 · Python, sin dependencias · 32 de 32 pruebas · MIT</sub>
 
 <p>
 <a href="https://github.com/Lio2K/kingdom-starter"><picture>
   <source media="(max-width: 600px)" srcset="img/kingdom-starter-movil.webp">
-  <img src="img/kingdom-starter.webp" width="100%" alt="kingdom-starter, escrito en puntos de luz. Debajo, sus cuatro pasos: cola, la siguiente tarea; agente, la hace; revisor, otro modelo la mira; lección, si algo falla. Un LED rojo marca al revisor.">
+  <img src="img/kingdom-starter.webp" width="100%" alt="kingdom-starter. Debajo, sus cuatro pasos: cola, la siguiente tarea; agente, la hace; revisor, otro modelo la mira; lección, si algo falla. Un LED rojo marca al revisor.">
 </picture></a>
 </p>
 
-**[kingdom-starter](https://github.com/Lio2K/kingdom-starter)** es una plantilla para montar tu propio equipo de agentes de Claude Code, con cola de tareas, revisión y tope de gasto. En Python y sin dependencias.<br><sub>119 de 119 pruebas · MIT</sub>
+**[kingdom-starter](https://github.com/Lio2K/kingdom-starter)** es una plantilla para montar tu propio equipo de agentes de Claude Code, con cola de tareas, revisión y tope de gasto.<br><sub>v0.1.0 · Python, sin dependencias · 119 de 119 pruebas · MIT</sub>
 
 **En el taller:** Loi's Kingdom, el equipo de agentes que trabaja de noche en mis proyectos. Es privado; kingdom-starter es su versión abierta.
 
@@ -34,7 +34,7 @@ Soy Lio. Hago webs, apps de Android y programas de Windows, casi siempre con age
 <p>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="img/firma-negra.webp">
-  <img src="img/firma-blanca.webp" width="180" alt="Lio, firmado a mano">
+  <img src="img/firma-blanca.webp" width="180" alt="Firma de Lio">
 </picture>
 </p>
 
